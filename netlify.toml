@@ -1,9 +1,7 @@
 [build]
   # The key fix: Use CI=false to allow warnings and npm ci for a clean install
-  command = "npm ci && npm run build"
+  command = "CI=false npm ci && npm run build"
   publish = "build"
 
 [build.environment]
   NODE_VERSION = "18"
-  # Add this important environment variable for Create React App
-  CI = "false"
