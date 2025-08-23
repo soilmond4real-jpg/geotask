@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  publish = "build" # Create React App always builds to a folder named 'build'
+
+[build.environment]
+  # This is the key fix. Use a Node.js LTS version known to work with Create React App.
+  NODE_VERSION = "18" 
